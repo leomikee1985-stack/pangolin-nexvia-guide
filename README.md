@@ -1,0 +1,47 @@
+# 穿山甲VPN（Pangolin Nexvia）全平台安装与网络排错手册
+
+> **官方网站**：[https://www.pangolinnexvia.com/](https://www.pangolinnexvia.com/)  
+> **官方下载中心**：[全平台客户端下载（iOS / Android / Windows / macOS）](https://www.pangolinnexvia.com/download.html)  
+> **在线教程与攻略**：[全平台使用教程](https://www.pangolinnexvia.com/guide.html) · [博客攻略专栏](https://www.pangolinnexvia.com/blog/) · [VIP / SVIP 套餐对比](https://www.pangolinnexvia.com/purchase.html)
+
+本仓库整理了 **穿山甲VPN（Pangolin Nexvia）** 在 iOS、Android、Windows 和 macOS 四个平台上的常见安装步骤、系统权限放行、后台防断线与网络故障排查速查清单，方便日常查阅或分享给有需要的朋友。
+
+---
+
+## 一、全平台快速安装入口
+
+一个邮箱账号即可在手机、平板和电脑四端通用（VIP 支持 2 台、SVIP 支持 4 台设备同时在线）：
+
+| 平台 | 分发格式 | 首次配置重点 | 完整图文攻略 |
+|---|---|---|---|
+| **iOS（iPhone / iPad）** | Apple TestFlight | 使用 Safari 打开下载页，首次连接允许添加 VPN 配置 | [iOS TestFlight 安装完整教程](https://www.pangolinnexvia.com/blog/ios-testflight-vpn-guide.html) |
+| **Android（手机 / 平板）** | 官方 APK | 允许安装来源，并将客户端加入省电/后台白名单 | [安卓锁屏断线与后台保活指南](https://www.pangolinnexvia.com/blog/android-vpn-background-disconnect-fix.html) |
+| **macOS（MacBook / iMac）** | DMG 镜像 | 拖入“应用程序”文件夹，在“隐私与安全性”点击“仍要打开” | [Mac 无法验证开发者解决方法](https://www.pangolinnexvia.com/blog/mac-vpn-install-unidentified-developer.html) |
+| **Windows（Win10 / Win11）** | EXE 安装程序 | 放行 Windows 防火墙，避免与其他代理软件同时运行 | [Windows 连上却无法上网排查清单](https://www.pangolinnexvia.com/blog/windows-vpn-firewall-tray-guide.html) |
+
+---
+
+## 二、高频问题速查导航
+
+- **移动端问题**：[docs/ios-android-checklist.md](./docs/ios-android-checklist.md) — TestFlight 名额分流、小米/华为/OPPO/vivo/三星后台防杀清单
+- **桌面端问题**：[docs/desktop-troubleshooting.md](./docs/desktop-troubleshooting.md) — macOS Gatekeeper 放行、Windows 防火墙/浏览器代理冲突与系统时间同步
+- **场景与安全**：[docs/network-security-notes.md](./docs/network-security-notes.md) — 外服游戏节点选择、公共 Wi-Fi 加密上网、多设备名额管理
+
+---
+
+## 三、深度专题阅读（官方博客）
+
+1. [iOS 用 TestFlight 安装 VPN 客户端完整教程：从下载到首次连接](https://www.pangolinnexvia.com/blog/ios-testflight-vpn-guide.html)
+2. [安卓手机 VPN 锁屏断线怎么办？主流机型后台保活设置指南](https://www.pangolinnexvia.com/blog/android-vpn-background-disconnect-fix.html)
+3. [Mac 安装 DMG 客户端提示“无法验证开发者”怎么解决？macOS 完整指南](https://www.pangolinnexvia.com/blog/mac-vpn-install-unidentified-developer.html)
+4. [Windows 电脑 VPN 连上却无法上网？防火墙与网络排查清单](https://www.pangolinnexvia.com/blog/windows-vpn-firewall-tray-guide.html)
+5. [海外游戏加速器节点怎么选？延迟高、掉线排查与专线对比](https://www.pangolinnexvia.com/blog/overseas-game-vpn-node-selection.html)
+6. [酒店机场公共 Wi-Fi 安全吗？出差与远程办公加密上网指南](https://www.pangolinnexvia.com/blog/public-wifi-security-remote-work-vpn.html)
+7. [手机电脑怎么共用一个 VPN 账号？多设备同时在线与设备管理技巧](https://www.pangolinnexvia.com/blog/multi-device-vpn-account-sharing-guide.html)
+8. [免费 VPN 和付费 VPN 有什么区别？速度、稳定性与隐私风险全面对比](https://www.pangolinnexvia.com/blog/free-vpn-vs-paid-vpn-risks.html)
+
+---
+
+## 四、合规与使用说明
+
+请在遵守所在地法律法规以及 [服务协议](https://www.pangolinnexvia.com/terms-of-service.html) 和 [隐私政策](https://www.pangolinnexvia.com/privacy-policy.html) 的前提下使用本产品及相关客户端文档。
