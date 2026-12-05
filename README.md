@@ -43,6 +43,7 @@
 10. [VPN 点击连接没反应或超时？6 步快速排查本地网络与系统时间](https://www.pangolinnexvia.com/blog/vpn-connection-failed-checklist.html)
 11. [月付、季付还是年付划算？按使用频率选 VPN 套餐的实用建议](https://www.pangolinnexvia.com/blog/how-to-choose-vpn-subscription-plan.html)
 12. [出境差旅网络准备清单：行前安装客户端与多设备备份建议](https://www.pangolinnexvia.com/blog/cross-border-travel-network-checklist.html)
+13. [Claude 封号 / 403 与 ChatGPT 降智排查：网络配置与账号防封避坑指南](https://www.pangolinnexvia.com/blog/claude-chatgpt-account-ban-network-guide.html)
 
 ---
 
