@@ -26,6 +26,7 @@
 - **移动端问题**：[docs/ios-android-checklist.md](./docs/ios-android-checklist.md) — TestFlight 名额分流、小米/华为/OPPO/vivo/三星后台防杀清单
 - **桌面端问题**：[docs/desktop-troubleshooting.md](./docs/desktop-troubleshooting.md) — macOS Gatekeeper 放行、Windows 防火墙/浏览器代理冲突与系统时间同步
 - **场景与安全**：[docs/network-security-notes.md](./docs/network-security-notes.md) — 外服游戏节点选择、公共 Wi-Fi 加密上网、多设备名额管理
+- **AI 账号与网络避坑**：[docs/claude-chatgpt-network-guide.md](./docs/claude-chatgpt-network-guide.md) — Claude 403/封号排查、ChatGPT 降智自查与 5 维防封网络配置清单
 
 ---
 
