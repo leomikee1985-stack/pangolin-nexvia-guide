@@ -51,3 +51,11 @@
 ## 四、合规与使用说明
 
 请在遵守所在地法律法规以及 [服务协议](https://www.pangolinnexvia.com/terms-of-service.html) 和 [隐私政策](https://www.pangolinnexvia.com/privacy-policy.html) 的前提下使用本产品及相关客户端文档。
+
+### 延伸官方入口与镜像文档
+
+- **穿山甲VPN 官网**：[https://www.pangolinnexvia.com/](https://www.pangolinnexvia.com/)
+- **在线手册站（GitHub Pages）**：[https://leomikee1985-stack.github.io/pangolin-nexvia-guide/](https://leomikee1985-stack.github.io/pangolin-nexvia-guide/)
+- **Medium 专栏**：[https://medium.com/@leomikee1985](https://medium.com/@leomikee1985)
+- **官方下载速查 Gist**：[GitHub Gist](https://gist.github.com/leomikee1985-stack/f364831941c44f666428e67ac33af2f1)
+- **Telegra.ph 图文速览**：[全平台下载指南](https://telegra.ph/穿山甲VPN-官网入口与全平台客户端下载指南2026-12-08) · [VIP / SVIP 套餐说明](https://telegra.ph/穿山甲VPN-VIP-与-SVIP-套餐对比及多设备使用说明-12-08)
