@@ -45,6 +45,8 @@
 11. [月付、季付还是年付划算？按使用频率选 VPN 套餐的实用建议](https://www.pangolinnexvia.com/blog/how-to-choose-vpn-subscription-plan.html)
 12. [出境差旅网络准备清单：行前安装客户端与多设备备份建议](https://www.pangolinnexvia.com/blog/cross-border-travel-network-checklist.html)
 13. [Claude 封号 / 403 与 ChatGPT 降智排查：网络配置与账号防封避坑指南](https://www.pangolinnexvia.com/blog/claude-chatgpt-account-ban-network-guide.html)
+14. [ChatGPT 降智怎么判断与恢复？实测节点切换与浏览器环境排查](https://www.pangolinnexvia.com/blog/chatgpt-downgrade-check-and-fix-guide.html)
+15. [Cursor / Claude Code 连不上或报 403 怎么解决？开发者网络配置指南](https://www.pangolinnexvia.com/blog/cursor-claude-code-403-network-guide.html)
 
 ---
 
