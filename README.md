@@ -53,6 +53,8 @@
 19. [TikTok 打开黑屏、没网络连接或刷不出视频？2026 新手 5 步实测解决](https://www.pangolinnexvia.com/blog/tiktok-black-screen-no-network-fix-guide.html)
 20. [奈飞 Netflix 提示“正在使用解锁工具或代理”怎么办？追剧节点与 4K 流畅指南](https://www.pangolinnexvia.com/blog/netflix-proxy-detected-and-4k-unlock-guide.html)
 21. [iPhone 没有美区 Apple ID 怎么下载安装 VPN？TestFlight 免外区账号教程](https://www.pangolinnexvia.com/blog/iphone-install-vpn-without-us-apple-id.html)
+22. [Google Gemini 提示“所在地区不支持”怎么解决？2026 稳定节点与账号配置指南](https://www.pangolinnexvia.com/blog/google-gemini-region-not-supported-fix-guide.html)
+23. [不想折腾 Clash 和小火箭？2026 适合新手的一键连接 VPN 怎么选（支持 30 分钟免费试用）](https://www.pangolinnexvia.com/blog/one-click-vpn-vs-clash-shadowrocket-beginners.html)
 
 ---
 
