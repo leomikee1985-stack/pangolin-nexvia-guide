@@ -55,6 +55,8 @@
 21. [iPhone 没有美区 Apple ID 怎么下载安装 VPN？TestFlight 免外区账号教程](https://www.pangolinnexvia.com/blog/iphone-install-vpn-without-us-apple-id.html)
 22. [Google Gemini 提示“所在地区不支持”怎么解决？2026 稳定节点与账号配置指南](https://www.pangolinnexvia.com/blog/google-gemini-region-not-supported-fix-guide.html)
 23. [不想折腾 Clash 和小火箭？2026 适合新手的一键连接 VPN 怎么选（支持 30 分钟免费试用）](https://www.pangolinnexvia.com/blog/one-click-vpn-vs-clash-shadowrocket-beginners.html)
+24. [2027 Telegram（电报）注册与中文设置完全手册：收不到验证码与防封手把手教程](https://www.pangolinnexvia.com/blog/2027-telegram-register-complete-guide.html)
+25. [2027 普通人可合规申请的美国银行账户与海外消费卡完全指南（开户条件与避坑）](https://www.pangolinnexvia.com/blog/2027-us-bank-account-and-card-guide.html)
 
 ---
 
