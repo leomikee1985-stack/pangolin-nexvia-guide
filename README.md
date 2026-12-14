@@ -57,6 +57,8 @@
 ### 延伸官方入口与镜像文档
 
 - **穿山甲VPN 官网**：[https://www.pangolinnexvia.com/](https://www.pangolinnexvia.com/)
+- **X（Twitter）官方账号**：[https://x.com/PangolinNexvia](https://x.com/PangolinNexvia)
+- **YouTube 官方频道**：[穿山甲VPN 官方频道](https://www.youtube.com/channel/UCoG41vjbacODylBPSYmLQSw)
 - **在线手册站（GitHub Pages）**：[https://leomikee1985-stack.github.io/pangolin-nexvia-guide/](https://leomikee1985-stack.github.io/pangolin-nexvia-guide/)
 - **Medium 专栏**：[https://medium.com/@leomikee1985](https://medium.com/@leomikee1985)
 - **官方下载速查 Gist**：[GitHub Gist](https://gist.github.com/leomikee1985-stack/f364831941c44f666428e67ac33af2f1)
