@@ -50,6 +50,9 @@
 16. [2026 新手用 AI 副业出海怎么起步？必备海外工具与网络环境避坑清单](https://www.pangolinnexvia.com/blog/ai-side-hustle-overseas-tools-network-guide.html)
 17. [新手做 YouTube / 海外自媒体副业怎么搭网络？防限流与多设备稳定方案](https://www.pangolinnexvia.com/blog/youtube-tiktok-overseas-creator-network-setup.html)
 18. [国内独立开发与海外接单（Upwork / Fiverr / 出海 SaaS）网络防风控指南](https://www.pangolinnexvia.com/blog/freelance-indie-hacker-overseas-network-checklist.html)
+19. [TikTok 打开黑屏、没网络连接或刷不出视频？2026 新手 5 步实测解决](https://www.pangolinnexvia.com/blog/tiktok-black-screen-no-network-fix-guide.html)
+20. [奈飞 Netflix 提示“正在使用解锁工具或代理”怎么办？追剧节点与 4K 流畅指南](https://www.pangolinnexvia.com/blog/netflix-proxy-detected-and-4k-unlock-guide.html)
+21. [iPhone 没有美区 Apple ID 怎么下载安装 VPN？TestFlight 免外区账号教程](https://www.pangolinnexvia.com/blog/iphone-install-vpn-without-us-apple-id.html)
 
 ---
 
