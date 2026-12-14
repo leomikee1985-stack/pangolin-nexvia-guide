@@ -47,6 +47,9 @@
 13. [Claude 封号 / 403 与 ChatGPT 降智排查：网络配置与账号防封避坑指南](https://www.pangolinnexvia.com/blog/claude-chatgpt-account-ban-network-guide.html)
 14. [ChatGPT 降智怎么判断与恢复？实测节点切换与浏览器环境排查](https://www.pangolinnexvia.com/blog/chatgpt-downgrade-check-and-fix-guide.html)
 15. [Cursor / Claude Code 连不上或报 403 怎么解决？开发者网络配置指南](https://www.pangolinnexvia.com/blog/cursor-claude-code-403-network-guide.html)
+16. [2026 新手用 AI 副业出海怎么起步？必备海外工具与网络环境避坑清单](https://www.pangolinnexvia.com/blog/ai-side-hustle-overseas-tools-network-guide.html)
+17. [新手做 YouTube / 海外自媒体副业怎么搭网络？防限流与多设备稳定方案](https://www.pangolinnexvia.com/blog/youtube-tiktok-overseas-creator-network-setup.html)
+18. [国内独立开发与海外接单（Upwork / Fiverr / 出海 SaaS）网络防风控指南](https://www.pangolinnexvia.com/blog/freelance-indie-hacker-overseas-network-checklist.html)
 
 ---
 
