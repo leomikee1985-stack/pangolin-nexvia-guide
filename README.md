@@ -57,6 +57,8 @@
 23. [不想折腾 Clash 和小火箭？2026 适合新手的一键连接 VPN 怎么选（支持 30 分钟免费试用）](https://www.pangolinnexvia.com/blog/one-click-vpn-vs-clash-shadowrocket-beginners.html)
 24. [2027 Telegram（电报）注册与中文设置完全手册：收不到验证码与防封手把手教程](https://www.pangolinnexvia.com/blog/2027-telegram-register-complete-guide.html)
 25. [2027 普通人可合规申请的美国银行账户与海外消费卡完全指南（开户条件与避坑）](https://www.pangolinnexvia.com/blog/2027-us-bank-account-and-card-guide.html)
+26. [2027 美区 Apple ID 零成本注册完全手册：免信用卡、免税州填写与防锁机](https://www.pangolinnexvia.com/blog/2027-us-apple-id-register-complete-guide.html)
+27. [2027 Gmail / Google 账号注册完全手册：解决“此电话号码无法用于验证”](https://www.pangolinnexvia.com/blog/2027-gmail-register-phone-verify-fix-guide.html)
 
 ---
 
