@@ -60,6 +60,7 @@
 26. [2027 美区 Apple ID 零成本注册完全手册：免信用卡、免税州填写与防锁机](https://www.pangolinnexvia.com/blog/2027-us-apple-id-register-complete-guide.html)
 27. [2027 Gmail / Google 账号注册完全手册：解决“此电话号码无法用于验证”](https://www.pangolinnexvia.com/blog/2027-gmail-register-phone-verify-fix-guide.html)
 28. [2027 Google Antigravity 从 0 到 1 完全攻略：下载安装、中文汉化、必改设置与多 Agent 实战](https://www.pangolinnexvia.com/blog/2027-google-antigravity-complete-guide.html)
+29. [2027 Instagram（INS）注册完全手册：从 0 到 1 起号、收验证码、9 天养号与外贸防封避坑指南](https://www.pangolinnexvia.com/blog/2027-instagram-register-complete-guide.html)
 
 ---
 
@@ -71,7 +72,7 @@
 
 - **穿山甲VPN 官网**：[https://www.pangolinnexvia.com/](https://www.pangolinnexvia.com/)
 - **X（Twitter）官方账号**：[https://x.com/PangolinNexvia](https://x.com/PangolinNexvia)
-- **YouTube 官方频道**：[穿山甲VPN 官方频道](https://www.youtube.com/channel/UCoG41vjbacODylBPSYmLQSw)
+- **YouTube 视频频道**：[极客阿甲 | 出海AI工具（@GeekAjiaAI）](https://www.youtube.com/@GeekAjiaAI)
 - **Matters 中文专栏**：[https://matters.town/@pangolinvpn](https://matters.town/@pangolinvpn)
 - **在线手册站（GitHub Pages）**：[https://leomikee1985-stack.github.io/pangolin-nexvia-guide/](https://leomikee1985-stack.github.io/pangolin-nexvia-guide/)
 - **Medium 专栏**：[https://medium.com/@leomikee1985](https://medium.com/@leomikee1985)
