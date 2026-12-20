@@ -61,6 +61,8 @@
 27. [2027 Gmail / Google 账号注册完全手册：解决“此电话号码无法用于验证”](https://www.pangolinnexvia.com/blog/2027-gmail-register-phone-verify-fix-guide.html)
 28. [2027 Google Antigravity 从 0 到 1 完全攻略：下载安装、中文汉化、必改设置与多 Agent 实战](https://www.pangolinnexvia.com/blog/2027-google-antigravity-complete-guide.html)
 29. [2027 Instagram（INS）注册完全手册：从 0 到 1 起号、收验证码、9 天养号与外贸防封避坑指南](https://www.pangolinnexvia.com/blog/2027-instagram-register-complete-guide.html)
+30. [2027 WhatsApp 注册收不到验证码怎么办？+86 语音收码、7 天防封养号与解封申诉完全手册](https://www.pangolinnexvia.com/blog/2027-whatsapp-register-verify-unban-guide.html)
+31. [2027 TikTok 提示“访问太频繁”与发视频 0 播放怎么办？6 步实测恢复指南](https://www.pangolinnexvia.com/blog/2027-tiktok-too-many-attempts-zero-views-fix.html)
 
 ---
 
