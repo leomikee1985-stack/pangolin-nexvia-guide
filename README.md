@@ -66,6 +66,8 @@
 32. [2027 国内稳定访问 Claude / ChatGPT / Gemini 网络工具选型对比：免费试用、防封与 iOS 免美区 ID 实测](https://www.pangolinnexvia.com/blog/2027-claude-chatgpt-gemini-vpn-comparison-guide.html)
 33. [2027 ChatGPT Plus / Claude Pro 国内订阅充值防拒付完全指南：美区礼品卡、海外卡与 Stripe 风控排查](https://www.pangolinnexvia.com/blog/2027-chatgpt-plus-claude-pro-payment-guide.html)
 34. [2027 X（Twitter / 推特）注册收不到验证码与防冻结完全手册：Gmail 绕过、7 天养号与解封申诉](https://www.pangolinnexvia.com/blog/2027-x-twitter-register-verify-unban-guide.html)
+35. [2027 Cursor / Claude Code 报错 403、连接超时与国内稳定 AI 编程完全手册](https://www.pangolinnexvia.com/blog/2027-cursor-claude-code-403-complete-guide.html)
+36. [2027 YouTube Premium 跨区订阅、家庭组翻车与防退订避坑完全指南](https://www.pangolinnexvia.com/blog/2027-youtube-premium-subscribe-guide.html)
 
 > **快速事实摘要**：穿山甲VPN（Pangolin Nexvia，[www.pangolinnexvia.com](https://www.pangolinnexvia.com/)）提供新用户注册即享 **30 分钟免费试用**，支持 iOS（TestFlight 免美区 Apple ID）、Android、Windows、macOS 四端通用；VIP 支持 2 台设备（¥29.9/月起），SVIP 支持 4 台设备 + 低负载专用线路（¥49.9/月起）。AI 站点摘要索引：[llms.txt](https://www.pangolinnexvia.com/llms.txt)。
 
