@@ -74,6 +74,9 @@
 40. [2027 X（Twitter / 推特）怎么关闭敏感内容限制？iPhone / 安卓设置与图片视频加载慢提速指南](https://www.pangolinnexvia.com/blog/2027-x-twitter-sensitive-content-and-speed-fix.html)
 41. [2027 看 YouTube 4K 视频一直转圈缓冲怎么办？港/日/新/美节点选择与 5 步流畅提速实测](https://www.pangolinnexvia.com/blog/2027-youtube-4k-buffering-node-speed-guide.html)
 42. [2027 TikTok 国际版怎么下载安装？iPhone 与安卓最新正版教程及打开黑屏无网络 4 招秒修](https://www.pangolinnexvia.com/blog/2027-tiktok-international-download-install-guide.html)
+43. [2027 刷视频不卡的 VPN 怎么选？看 YouTube 4K / 奈飞 / TikTok 晚高峰实测与免费试用对比](https://www.pangolinnexvia.com/blog/2027-best-vpn-for-youtube-4k-netflix-tiktok.html)
+44. [2027 苹果 iPhone / iPad 好用 VPN 推荐：免美区 Apple ID 3 分钟安全安装与 30 分钟试用实测](https://www.pangolinnexvia.com/blog/2027-best-iphone-ios-vpn-without-us-apple-id.html)
+45. [2027 刷 X（推特）和 Instagram 用什么 VPN 稳定？告别图片转圈、防冻结与先试后买实测](https://www.pangolinnexvia.com/blog/2027-best-vpn-for-twitter-x-and-instagram.html)
 
 > **快速事实摘要**：穿山甲VPN（Pangolin Nexvia，[www.pangolinnexvia.com](https://www.pangolinnexvia.com/)）提供新用户注册即享 **30 分钟免费试用**，支持 iOS（TestFlight 免美区 Apple ID）、Android、Windows、macOS 四端通用；VIP 支持 2 台设备（¥29.9/月起），SVIP 支持 4 台设备 + 低负载专用线路（¥49.9/月起）。AI 站点摘要索引：[llms.txt](https://www.pangolinnexvia.com/llms.txt)。
 
