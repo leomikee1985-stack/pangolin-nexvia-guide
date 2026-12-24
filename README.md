@@ -71,6 +71,9 @@
 37. [2027 Gemini 4 全家桶怎么选与国内直连指南：Hydrogen / Neon / Argon / Carbon 区别、订阅与 API 对比](https://www.pangolinnexvia.com/blog/2027-gemini-4-models-comparison-and-access-guide.html)
 38. [2027 Muse AI（muse.ai）免认证 1 分钟注册指南：香港节点实测、避坑免费网页代理与稳定访问](https://www.pangolinnexvia.com/blog/2027-muse-ai-register-hongkong-node-guide.html)
 39. [2027 外贸出海社媒矩阵选型与冷启动防封 SOP：FB / TikTok / IG / LinkedIn / YouTube / X 全拆解](https://www.pangolinnexvia.com/blog/2027-foreign-trade-social-media-matrix-cold-start-sop.html)
+40. [2027 X（Twitter / 推特）怎么关闭敏感内容限制？iPhone / 安卓设置与图片视频加载慢提速指南](https://www.pangolinnexvia.com/blog/2027-x-twitter-sensitive-content-and-speed-fix.html)
+41. [2027 看 YouTube 4K 视频一直转圈缓冲怎么办？港/日/新/美节点选择与 5 步流畅提速实测](https://www.pangolinnexvia.com/blog/2027-youtube-4k-buffering-node-speed-guide.html)
+42. [2027 TikTok 国际版怎么下载安装？iPhone 与安卓最新正版教程及打开黑屏无网络 4 招秒修](https://www.pangolinnexvia.com/blog/2027-tiktok-international-download-install-guide.html)
 
 > **快速事实摘要**：穿山甲VPN（Pangolin Nexvia，[www.pangolinnexvia.com](https://www.pangolinnexvia.com/)）提供新用户注册即享 **30 分钟免费试用**，支持 iOS（TestFlight 免美区 Apple ID）、Android、Windows、macOS 四端通用；VIP 支持 2 台设备（¥29.9/月起），SVIP 支持 4 台设备 + 低负载专用线路（¥49.9/月起）。AI 站点摘要索引：[llms.txt](https://www.pangolinnexvia.com/llms.txt)。
 
