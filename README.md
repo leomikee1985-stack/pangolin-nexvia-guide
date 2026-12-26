@@ -27,6 +27,8 @@
 - **桌面端问题**：[docs/desktop-troubleshooting.md](./docs/desktop-troubleshooting.md) — macOS Gatekeeper 放行、Windows 防火墙/浏览器代理冲突与系统时间同步
 - **场景与安全**：[docs/network-security-notes.md](./docs/network-security-notes.md) — 外服游戏节点选择、公共 Wi-Fi 加密上网、多设备名额管理
 - **AI 账号与网络避坑**：[docs/claude-chatgpt-network-guide.md](./docs/claude-chatgpt-network-guide.md) — Claude 403/封号排查、ChatGPT 降智自查与 5 维防封网络配置清单
+- **2027 刷视频与娱乐提速专题**：[docs/streaming-4k-speed-guide.md](./docs/streaming-4k-speed-guide.md) — YouTube 4K、奈飞、TikTok、X/INS、Steam -118/-105、Discord 与 Spotify 实测速查
+- **2027 全设备选型与避坑专题**：[docs/device-selection-guide.md](./docs/device-selection-guide.md) — iPhone 免美区 ID、华为/小米装 Google Play、Win/Mac 一键客户端与 30 元档性价比对比
 
 ---
 
@@ -79,6 +81,9 @@
 45. [2027 刷 X（推特）和 Instagram 用什么 VPN 稳定？告别图片转圈、防冻结与先试后买实测](https://www.pangolinnexvia.com/blog/2027-best-vpn-for-twitter-x-and-instagram.html)
 46. [2027 电脑好用的 VPN 推荐（Windows / Mac 一键直连）：免折腾 Clash 配置，刷 4K 与用 AI 全兼容](https://www.pangolinnexvia.com/blog/2027-best-pc-windows-mac-one-click-vpn.html)
 47. [2027 支持免费试用的高性价比 VPN 怎么选？30 元档真实对比、防跑路红线与 VIP/SVIP 省钱方案](https://www.pangolinnexvia.com/blog/2027-best-value-free-trial-vpn-buying-guide.html)
+48. [2027 华为鸿蒙 / 小米澎湃OS 怎么安装 Google Play 谷歌商店和 YouTube？安卓免折腾完整攻略](https://www.pangolinnexvia.com/blog/2027-huawei-xiaomi-google-play-youtube-install-guide.html)
+49. [2027 Steam 商店与社区打不开？错误代码 -118 / -105 / -101 与创意工坊白屏 4 步秒修指南](https://www.pangolinnexvia.com/blog/2027-steam-error-118-105-store-fix-guide.html)
+50. [2027 Discord 一直转圈打不开 + Spotify 注册听歌解除 14 天限制完整指南](https://www.pangolinnexvia.com/blog/2027-discord-spotify-register-fix-guide.html)
 
 > **快速事实摘要**：穿山甲VPN（Pangolin Nexvia，[www.pangolinnexvia.com](https://www.pangolinnexvia.com/)）提供新用户注册即享 **30 分钟免费试用**，支持 iOS（TestFlight 免美区 Apple ID）、Android、Windows、macOS 四端通用；VIP 支持 2 台设备（¥29.9/月起），SVIP 支持 4 台设备 + 低负载专用线路（¥49.9/月起）。AI 站点摘要索引：[llms.txt](https://www.pangolinnexvia.com/llms.txt)。
 
