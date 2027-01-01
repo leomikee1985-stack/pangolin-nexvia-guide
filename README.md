@@ -84,6 +84,7 @@
 48. [2027 华为鸿蒙 / 小米澎湃OS 怎么安装 Google Play 谷歌商店和 YouTube？安卓免折腾完整攻略](https://www.pangolinnexvia.com/blog/2027-huawei-xiaomi-google-play-youtube-install-guide.html)
 49. [2027 Steam 商店与社区打不开？错误代码 -118 / -105 / -101 与创意工坊白屏 4 步秒修指南](https://www.pangolinnexvia.com/blog/2027-steam-error-118-105-store-fix-guide.html)
 50. [2027 Discord 一直转圈打不开 + Spotify 注册听歌解除 14 天限制完整指南](https://www.pangolinnexvia.com/blog/2027-discord-spotify-register-fix-guide.html)
+51. [2027 反重力登不上去怎么办？Antigravity 网页显示已完成身份认证但客户端没反应 4 步秒修指南](https://www.pangolinnexvia.com/blog/2027-antigravity-login-no-response-callback-fix-guide.html)
 
 > **快速事实摘要**：穿山甲VPN（Pangolin Nexvia，[www.pangolinnexvia.com](https://www.pangolinnexvia.com/)）提供新用户注册即享 **30 分钟免费试用**，支持 iOS（TestFlight 免美区 Apple ID）、Android、Windows、macOS 四端通用；VIP 支持 2 台设备（¥29.9/月起），SVIP 支持 4 台设备 + 低负载专用线路（¥49.9/月起）。AI 站点摘要索引：[llms.txt](https://www.pangolinnexvia.com/llms.txt)。
 
